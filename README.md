@@ -17,4 +17,6 @@ Optional: a few words about you and what you'd like to work on.
 To contribute, your name and a contact email will be needed, for copyright and open sourcing; how we collect them is clarified later. Don't put them here: the repo is public.
 Rather not open a pull request, or not show your name in this list? Ask an owner to add you, with a pseudonym if you like.
 
+**Find your way:** [wayfinding](https://github.com/Romanian-AI-Initiative/wayfinding), an index to what the initiative has gathered so far.
+
 **Talk:** [Discord](https://discord.gg/kBUnDrbmE9) and [Discussions](../../discussions).
