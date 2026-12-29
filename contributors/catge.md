@@ -12,5 +12,4 @@ Inginer din București, cu experiență în cercetare-dezvoltare, proiectarea ș
 
 În RAI m-am înscris în departamentul 01 (Strategy & Leadership), cu aproximativ 4 ore pe săptămână. Mă interesează strategia tehnologică, definirea conceptului și a capabilităților viitoarei familii de modele și implementarea lor în aplicații reale, în colaborare cu grupurile **G1**, **G4** și **G5**.
 
-[LinkedIn](https://www.linkedin.com/in/catalin-g-vasile/)
 
